@@ -26,7 +26,7 @@
 
 | Project | Description | Tools |
 |---|---|---|
-| [🎯 Keep It Level](https://github.com/Jiboti/keep-it-level)| Plateforme gyrostabilisée pour antenne GNSS de drone — mention honorable, EDTH Paris 2026. | SolidWorks, C++, Impression 3D |
+| [🎯 Keep It Level](https://github.com/Jiboti/keep-it-level) | Gyro-stabilized platform for a drone GNSS antenna — honorable mention, EDTH Paris 2026. | SolidWorks, C++, 3D printing |
 | [🔴 Finding Jezero on Earth](https://github.com/Jiboti/jezero-analog-finder) | Earth analogs of Mars’ Jezero crater from NASA satellite data — NASA Space Apps 2026. | Google Earth Engine, Python, Streamlit |
 | [🛰️ C'space CubeSat 1U](https://github.com/Jiboti/cspace-cubesat-1u) | 1U CubeSat designed and built for the C'Space campaign (CNES / Planète Sciences). | CATIA, Fusion 360, Matlab |
 | [🐦Ornithoptère](https://github.com/Jiboti/Ornithoptere) | Ornithoptère designed for yearly project | Solidworks, Matlab |
