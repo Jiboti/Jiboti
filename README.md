@@ -26,6 +26,7 @@
 
 | Project | Description | Tools |
 |---|---|---|
+| [✈️ Mach 5 Airliner Propulsion](https://github.com/Jiboti/mach5-tbcc-propulsion) | Hydrogen turbojet + ramjet engine design for a 62-passenger Mach 5 airliner. | Python, SciPy, LaTeX |
 | [🎯 Keep It Level](https://github.com/Jiboti/keep-it-level) | Gyro-stabilized platform for a drone GNSS antenna — honorable mention, EDTH Paris 2026. | SolidWorks, C++, 3D printing |
 | [🔴 Finding Jezero on Earth](https://github.com/Jiboti/jezero-analog-finder) | Earth analogs of Mars’ Jezero crater from NASA satellite data — NASA Space Apps 2026. | Google Earth Engine, Python, Streamlit |
 | [🛰️ C'space CubeSat 1U](https://github.com/Jiboti/cspace-cubesat-1u) | 1U CubeSat designed and built for the C'Space campaign (CNES / Planète Sciences). | CATIA, Fusion 360, Matlab |
