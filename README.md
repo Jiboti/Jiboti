@@ -36,5 +36,5 @@
 | [🚢 Vogue Merry](https://github.com/Jiboti/Vogue-Merry) | 3D modeling and rendering project. | SolidWorks |
 | [🏜️ Alterdune](https://github.com/Jiboti/alterdune) | A turn-based roguelike RPG in C++ | C++17, SFML, ImGui |
 | [🏠 AirBnB Notebook](https://github.com/Jiboti/AirBNB_Notebook) | Exploratory data analysis of Airbnb listings. | Python, scikit-learn, pandas |
-| [🔠 MotsGlissés](https://github.com/Boctuline/MotsGlisses) | Word-sliding puzzle game. | C++ |
+| [🔠 MotsGlissés](https://github.com/Boctuline/MotsGlisses) | Word-search puzzle game with falling letters. | C# |
 | 🔢 [Handwritten Number Recognition](https://github.com/Jiboti/handwritten-number-recognition) | Multi-digit handwritten number recognition — CNN + OpenCV pipeline with GUI. | Python, PyTorch, OpenCV |
